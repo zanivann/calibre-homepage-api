@@ -1,0 +1,11 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Arquivos do Plugin Empacotado
+*.zip
+
+# Arquivos de sistema do macOS
+.DS_Store
